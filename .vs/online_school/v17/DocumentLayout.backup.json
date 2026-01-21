@@ -1,0 +1,1376 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\mycode\\asp.net\\online_school\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\services\\userauthenticator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\services\\userauthenticator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\services\\rolepermissionresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\services\\rolepermissionresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\services\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\services\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\services\\irolepermissionresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\services\\irolepermissionresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\services\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\services\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\services\\iuserauthenticator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\services\\iuserauthenticator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\models\\authdefaults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\models\\authdefaults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\models\\rolepermissionsoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\models\\rolepermissionsoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\models\\authenticateduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\models\\authenticateduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\models\\generatedjwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\models\\generatedjwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\models\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\models\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\auth\\models\\systemroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\auth\\models\\systemroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\controllers\\studentidcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\controllers\\studentidcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\enrolments\\controllers\\enrolmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\enrolments\\controllers\\enrolmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\service\\queryservicestudentidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\service\\queryservicestudentidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\service\\commandservicestudentidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\service\\commandservicestudentidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\service\\iqueryservicestudentidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\service\\iqueryservicestudentidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\service\\icommandservicestudentidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\service\\icommandservicestudentidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\service\\queryserviceenrolment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\service\\queryserviceenrolment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\service\\iqueryserviceenrolment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\service\\iqueryserviceenrolment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\service\\queryservicebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\service\\queryservicebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\service\\iqueryservicebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\service\\iqueryservicebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\service\\queryservicecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\service\\queryservicecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\service\\commandservicecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\service\\commandservicecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\service\\iqueryservicecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\service\\iqueryservicecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\service\\icommandservicecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\service\\icommandservicecourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\service\\queryservicestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\service\\queryservicestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\service\\commandservicestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\service\\commandservicestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\service\\iqueryservicestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\service\\iqueryservicestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\service\\icommandservicestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\service\\icommandservicestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\repository\\studentidcardrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\repository\\studentidcardrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\repository\\istudentidcardrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\repository\\istudentidcardrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\enrolments\\repository\\enrolmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\enrolments\\repository\\enrolmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\enrolments\\repository\\ienrolmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\enrolments\\repository\\ienrolmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\repository\\bookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\repository\\bookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\repository\\ibookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\repository\\ibookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\repository\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\repository\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\repository\\icourserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\repository\\icourserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\repository\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\repository\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\repository\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\repository\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\enrolments\\dto\\enrolmentupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\enrolments\\dto\\enrolmentupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\system\\exceptions\\cardnumberalreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\system\\exceptions\\cardnumberalreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\system\\exceptions\\enrolmentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\system\\exceptions\\enrolmentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\system\\exceptions\\studentidcardalreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\system\\exceptions\\studentidcardalreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\system\\exceptions\\studentidcardnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\system\\exceptions\\studentidcardnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\system\\exceptions\\studentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\system\\exceptions\\studentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\system\\exceptions\\booknotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\system\\exceptions\\booknotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\system\\exceptions\\coursenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\system\\exceptions\\coursenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\system\\exceptions\\enrolmentalreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\system\\exceptions\\enrolmentalreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\system\\exceptionmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\system\\exceptionmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\enrolments\\mappers\\enrolmentmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\enrolments\\mappers\\enrolmentmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\mappers\\studentidcardmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\mappers\\studentidcardmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\mappers\\bookmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\mappers\\bookmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\mappers\\coursemappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\mappers\\coursemappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\mappers\\studentmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\mappers\\studentmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\enrolments\\dto\\enrolmentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\enrolments\\dto\\enrolmentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\enrolments\\dto\\enrolmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\enrolments\\dto\\enrolmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\dto\\studentidcardresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\dto\\studentidcardresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\dto\\studentidcardupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\dto\\studentidcardupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\dto\\studentidcardrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\dto\\studentidcardrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\dto\\bookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\dto\\bookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\dto\\bookupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\dto\\bookupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\dto\\bookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\dto\\bookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\dto\\courseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\dto\\courseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\dto\\courseupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\dto\\courseupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\dto\\courserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\dto\\courserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\dto\\studentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\dto\\studentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\dto\\studentupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\dto\\studentupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\dto\\studentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\dto\\studentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\data\\migrations\\createschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\data\\migrations\\createschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\enrolments\\models\\enrolment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\enrolments\\models\\enrolment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\studentidcards\\models\\studetidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\studentidcards\\models\\studetidcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\courses\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\courses\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\books\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\books\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\students\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\students\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|c:\\mycode\\asp.net\\online_school\\online_school\\online_school.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3AE2C62-02DB-4F32-ADDF-8A0B7540D531}|online_school\\online_school.csproj|solutionrelative:online_school\\online_school.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 367,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Services\\JwtTokenGenerator.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "online_school\\Auth\\Services\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:01:28.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Services\\PasswordHasher.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "online_school\\Auth\\Services\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:01:16.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RolePermissionResolver.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\RolePermissionResolver.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Services\\RolePermissionResolver.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\RolePermissionResolver.cs",
+              "RelativeToolTip": "online_school\\Auth\\Services\\RolePermissionResolver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:01:03.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRolePermissionResolver.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\IRolePermissionResolver.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Services\\IRolePermissionResolver.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\IRolePermissionResolver.cs",
+              "RelativeToolTip": "online_school\\Auth\\Services\\IRolePermissionResolver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:00:54.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IJwtTokenGenerator.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\IJwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Services\\IJwtTokenGenerator.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\IJwtTokenGenerator.cs",
+              "RelativeToolTip": "online_school\\Auth\\Services\\IJwtTokenGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:00:45.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserAuthenticator.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\IUserAuthenticator.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Services\\IUserAuthenticator.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\IUserAuthenticator.cs",
+              "RelativeToolTip": "online_school\\Auth\\Services\\IUserAuthenticator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:00:31.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\appsettings.json",
+              "RelativeDocumentMoniker": "online_school\\appsettings.json",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\appsettings.json",
+              "RelativeToolTip": "online_school\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T13:32:57.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserAuthenticator.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\UserAuthenticator.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Services\\UserAuthenticator.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Services\\UserAuthenticator.cs",
+              "RelativeToolTip": "online_school\\Auth\\Services\\UserAuthenticator.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwBwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:01:43.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthDefaults.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\AuthDefaults.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Models\\AuthDefaults.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\AuthDefaults.cs",
+              "RelativeToolTip": "online_school\\Auth\\Models\\AuthDefaults.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:00:03.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RolePermissionsOptions.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\RolePermissionsOptions.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Models\\RolePermissionsOptions.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\RolePermissionsOptions.cs",
+              "RelativeToolTip": "online_school\\Auth\\Models\\RolePermissionsOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:59:52.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthenticatedUser.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\AuthenticatedUser.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Models\\AuthenticatedUser.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\AuthenticatedUser.cs",
+              "RelativeToolTip": "online_school\\Auth\\Models\\AuthenticatedUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:59:38.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GeneratedJwt.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\GeneratedJwt.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Models\\GeneratedJwt.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\GeneratedJwt.cs",
+              "RelativeToolTip": "online_school\\Auth\\Models\\GeneratedJwt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:59:30.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Program.cs",
+              "RelativeDocumentMoniker": "online_school\\Program.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Program.cs",
+              "RelativeToolTip": "online_school\\Program.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAgwK0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T14:17:36.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Controller\\AuthController.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Controller\\AuthController.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Controller\\AuthController.cs",
+              "RelativeToolTip": "online_school\\Auth\\Controller\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T15:02:10.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Models\\JwtOptions.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\JwtOptions.cs",
+              "RelativeToolTip": "online_school\\Auth\\Models\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:59:18.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SystemRoles.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\SystemRoles.cs",
+              "RelativeDocumentMoniker": "online_school\\Auth\\Models\\SystemRoles.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Auth\\Models\\SystemRoles.cs",
+              "RelativeToolTip": "online_school\\Auth\\Models\\SystemRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:58:42.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentIdCardController.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Controllers\\StudentIdCardController.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Controllers\\StudentIdCardController.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Controllers\\StudentIdCardController.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Controllers\\StudentIdCardController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAqwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:48:33.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EnrolmentController.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Controllers\\EnrolmentController.cs",
+              "RelativeDocumentMoniker": "online_school\\Enrolments\\Controllers\\EnrolmentController.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Controllers\\EnrolmentController.cs",
+              "RelativeToolTip": "online_school\\Enrolments\\Controllers\\EnrolmentController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:48:17.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Controllers\\BookController.cs",
+              "RelativeToolTip": "online_school\\Books\\Controllers\\BookController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:47:55.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "online_school\\Courses\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:47:27.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "online_school\\Students\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:46:36.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "QueryServiceStudentIdCard.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Service\\QueryServiceStudentIdCard.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Service\\QueryServiceStudentIdCard.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Service\\QueryServiceStudentIdCard.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Service\\QueryServiceStudentIdCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:37:42.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CommandServiceStudentIdCard.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Service\\CommandServiceStudentIdCard.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Service\\CommandServiceStudentIdCard.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Service\\CommandServiceStudentIdCard.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Service\\CommandServiceStudentIdCard.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAiwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:37:34.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IQueryServiceStudentIdCard.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Service\\IQueryServiceStudentIdCard.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Service\\IQueryServiceStudentIdCard.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Service\\IQueryServiceStudentIdCard.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Service\\IQueryServiceStudentIdCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:37:26.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICommandServiceStudentIdCard.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Service\\ICommandServiceStudentIdCard.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Service\\ICommandServiceStudentIdCard.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Service\\ICommandServiceStudentIdCard.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Service\\ICommandServiceStudentIdCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:37:16.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QueryServiceEnrolment.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Service\\QueryServiceEnrolment.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Service\\QueryServiceEnrolment.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Service\\QueryServiceEnrolment.cs",
+              "RelativeToolTip": "online_school\\Books\\Service\\QueryServiceEnrolment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:37:01.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IQueryServiceEnrolment.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Service\\IQueryServiceEnrolment.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Service\\IQueryServiceEnrolment.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Service\\IQueryServiceEnrolment.cs",
+              "RelativeToolTip": "online_school\\Books\\Service\\IQueryServiceEnrolment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:36:52.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "QueryServiceBook.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Service\\QueryServiceBook.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Service\\QueryServiceBook.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Service\\QueryServiceBook.cs",
+              "RelativeToolTip": "online_school\\Books\\Service\\QueryServiceBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:36:44.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IQueryServiceBook.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Service\\IQueryServiceBook.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Service\\IQueryServiceBook.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Service\\IQueryServiceBook.cs",
+              "RelativeToolTip": "online_school\\Books\\Service\\IQueryServiceBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:36:09.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "QueryServiceCourse.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Service\\QueryServiceCourse.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Service\\QueryServiceCourse.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Service\\QueryServiceCourse.cs",
+              "RelativeToolTip": "online_school\\Courses\\Service\\QueryServiceCourse.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:35:52.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CommandServiceCourse.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Service\\CommandServiceCourse.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Service\\CommandServiceCourse.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Service\\CommandServiceCourse.cs",
+              "RelativeToolTip": "online_school\\Courses\\Service\\CommandServiceCourse.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:35:38.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IQueryServiceCourse.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Service\\IQueryServiceCourse.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Service\\IQueryServiceCourse.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Service\\IQueryServiceCourse.cs",
+              "RelativeToolTip": "online_school\\Courses\\Service\\IQueryServiceCourse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:35:29.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ICommandServiceCourse.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Service\\ICommandServiceCourse.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Service\\ICommandServiceCourse.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Service\\ICommandServiceCourse.cs",
+              "RelativeToolTip": "online_school\\Courses\\Service\\ICommandServiceCourse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:35:20.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "QueryServiceStudent.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Service\\QueryServiceStudent.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Service\\QueryServiceStudent.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Service\\QueryServiceStudent.cs",
+              "RelativeToolTip": "online_school\\Students\\Service\\QueryServiceStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:35:07.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CommandServiceStudent.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Service\\CommandServiceStudent.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Service\\CommandServiceStudent.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Service\\CommandServiceStudent.cs",
+              "RelativeToolTip": "online_school\\Students\\Service\\CommandServiceStudent.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAYwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:34:19.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IQueryServiceStudent.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Service\\IQueryServiceStudent.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Service\\IQueryServiceStudent.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Service\\IQueryServiceStudent.cs",
+              "RelativeToolTip": "online_school\\Students\\Service\\IQueryServiceStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:34:08.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ICommandServiceStudent.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Service\\ICommandServiceStudent.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Service\\ICommandServiceStudent.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Service\\ICommandServiceStudent.cs",
+              "RelativeToolTip": "online_school\\Students\\Service\\ICommandServiceStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:33:56.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "StudentIdCardRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Repository\\StudentIdCardRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Repository\\StudentIdCardRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Repository\\StudentIdCardRepo.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Repository\\StudentIdCardRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:33:36.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IStudentIdCardRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Repository\\IStudentIdCardRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Repository\\IStudentIdCardRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Repository\\IStudentIdCardRepo.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Repository\\IStudentIdCardRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:33:28.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EnrolmentRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Repository\\EnrolmentRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\Enrolments\\Repository\\EnrolmentRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Repository\\EnrolmentRepo.cs",
+              "RelativeToolTip": "online_school\\Enrolments\\Repository\\EnrolmentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:33:12.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IEnrolmentRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Repository\\IEnrolmentRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\Enrolments\\Repository\\IEnrolmentRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Repository\\IEnrolmentRepo.cs",
+              "RelativeToolTip": "online_school\\Enrolments\\Repository\\IEnrolmentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:33:05.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BookRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Repository\\BookRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Repository\\BookRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Repository\\BookRepo.cs",
+              "RelativeToolTip": "online_school\\Books\\Repository\\BookRepo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:32:51.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IBookRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Repository\\IBookRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Repository\\IBookRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Repository\\IBookRepo.cs",
+              "RelativeToolTip": "online_school\\Books\\Repository\\IBookRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:32:44.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CourseRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Repository\\CourseRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Repository\\CourseRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Repository\\CourseRepo.cs",
+              "RelativeToolTip": "online_school\\Courses\\Repository\\CourseRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:32:29.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ICourseRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Repository\\ICourseRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Repository\\ICourseRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Repository\\ICourseRepo.cs",
+              "RelativeToolTip": "online_school\\Courses\\Repository\\ICourseRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:32:20.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Repository\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Repository\\StudentRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Repository\\StudentRepo.cs",
+              "RelativeToolTip": "online_school\\Students\\Repository\\StudentRepo.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswBIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:31:40.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IStudentRepo.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Repository\\IStudentRepo.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Repository\\IStudentRepo.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Repository\\IStudentRepo.cs",
+              "RelativeToolTip": "online_school\\Students\\Repository\\IStudentRepo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA0wBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:31:26.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "EnrolmentUpdateRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Dto\\EnrolmentUpdateRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\Enrolments\\Dto\\EnrolmentUpdateRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Dto\\EnrolmentUpdateRequest.cs",
+              "RelativeToolTip": "online_school\\Enrolments\\Dto\\EnrolmentUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:31:11.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CardNumberAlreadyExistsException.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\CardNumberAlreadyExistsException.cs",
+              "RelativeDocumentMoniker": "online_school\\System\\Exceptions\\CardNumberAlreadyExistsException.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\CardNumberAlreadyExistsException.cs",
+              "RelativeToolTip": "online_school\\System\\Exceptions\\CardNumberAlreadyExistsException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:30:45.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "StudentIdCardAlreadyExistsException.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\StudentIdCardAlreadyExistsException.cs",
+              "RelativeDocumentMoniker": "online_school\\System\\Exceptions\\StudentIdCardAlreadyExistsException.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\StudentIdCardAlreadyExistsException.cs",
+              "RelativeToolTip": "online_school\\System\\Exceptions\\StudentIdCardAlreadyExistsException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:30:24.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "StudentIdCardNotFoundException.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\StudentIdCardNotFoundException.cs",
+              "RelativeDocumentMoniker": "online_school\\System\\Exceptions\\StudentIdCardNotFoundException.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\StudentIdCardNotFoundException.cs",
+              "RelativeToolTip": "online_school\\System\\Exceptions\\StudentIdCardNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:30:15.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "EnrolmentAlreadyExistsException.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\EnrolmentAlreadyExistsException.cs",
+              "RelativeDocumentMoniker": "online_school\\System\\Exceptions\\EnrolmentAlreadyExistsException.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\EnrolmentAlreadyExistsException.cs",
+              "RelativeToolTip": "online_school\\System\\Exceptions\\EnrolmentAlreadyExistsException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:30:07.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "EnrolmentNotFoundException.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\EnrolmentNotFoundException.cs",
+              "RelativeDocumentMoniker": "online_school\\System\\Exceptions\\EnrolmentNotFoundException.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\EnrolmentNotFoundException.cs",
+              "RelativeToolTip": "online_school\\System\\Exceptions\\EnrolmentNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:30:00.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BookNotFoundException.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\BookNotFoundException.cs",
+              "RelativeDocumentMoniker": "online_school\\System\\Exceptions\\BookNotFoundException.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\BookNotFoundException.cs",
+              "RelativeToolTip": "online_school\\System\\Exceptions\\BookNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:29:41.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CourseNotFoundException.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\CourseNotFoundException.cs",
+              "RelativeDocumentMoniker": "online_school\\System\\Exceptions\\CourseNotFoundException.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\CourseNotFoundException.cs",
+              "RelativeToolTip": "online_school\\System\\Exceptions\\CourseNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:29:31.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "StudentNotFoundException.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\StudentNotFoundException.cs",
+              "RelativeDocumentMoniker": "online_school\\System\\Exceptions\\StudentNotFoundException.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\Exceptions\\StudentNotFoundException.cs",
+              "RelativeToolTip": "online_school\\System\\Exceptions\\StudentNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:29:20.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ExceptionMessage.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\ExceptionMessage.cs",
+              "RelativeDocumentMoniker": "online_school\\System\\ExceptionMessage.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\System\\ExceptionMessage.cs",
+              "RelativeToolTip": "online_school\\System\\ExceptionMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:28:02.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "EnrolmentMappingProfile.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Mappers\\EnrolmentMappingProfile.cs",
+              "RelativeDocumentMoniker": "online_school\\Enrolments\\Mappers\\EnrolmentMappingProfile.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Mappers\\EnrolmentMappingProfile.cs",
+              "RelativeToolTip": "online_school\\Enrolments\\Mappers\\EnrolmentMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:11:51.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "StudentIdCardMappingProfile.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Mappers\\StudentIdCardMappingProfile.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Mappers\\StudentIdCardMappingProfile.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Mappers\\StudentIdCardMappingProfile.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Mappers\\StudentIdCardMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:11:34.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "BookMappingProfile.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Mappers\\BookMappingProfile.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Mappers\\BookMappingProfile.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Mappers\\BookMappingProfile.cs",
+              "RelativeToolTip": "online_school\\Books\\Mappers\\BookMappingProfile.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:11:10.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CourseMappingProfile.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Mappers\\CourseMappingProfile.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Mappers\\CourseMappingProfile.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Mappers\\CourseMappingProfile.cs",
+              "RelativeToolTip": "online_school\\Courses\\Mappers\\CourseMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:10:55.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "StudentMappingProfile.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Mappers\\StudentMappingProfile.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Mappers\\StudentMappingProfile.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Mappers\\StudentMappingProfile.cs",
+              "RelativeToolTip": "online_school\\Students\\Mappers\\StudentMappingProfile.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:10:33.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "EnrolmentResponse.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Dto\\EnrolmentResponse.cs",
+              "RelativeDocumentMoniker": "online_school\\Enrolments\\Dto\\EnrolmentResponse.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Dto\\EnrolmentResponse.cs",
+              "RelativeToolTip": "online_school\\Enrolments\\Dto\\EnrolmentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:03:35.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "EnrolmentRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Dto\\EnrolmentRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\Enrolments\\Dto\\EnrolmentRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Dto\\EnrolmentRequest.cs",
+              "RelativeToolTip": "online_school\\Enrolments\\Dto\\EnrolmentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:03:27.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "StudentIdCardResponse.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Dto\\StudentIdCardResponse.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Dto\\StudentIdCardResponse.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Dto\\StudentIdCardResponse.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Dto\\StudentIdCardResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:03:16.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "StudentIdCardUpdateRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Dto\\StudentIdCardUpdateRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Dto\\StudentIdCardUpdateRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Dto\\StudentIdCardUpdateRequest.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Dto\\StudentIdCardUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:03:08.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "StudentIdCardRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Dto\\StudentIdCardRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Dto\\StudentIdCardRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Dto\\StudentIdCardRequest.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Dto\\StudentIdCardRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:02:59.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "BookResponse.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Dto\\BookResponse.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Dto\\BookResponse.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Dto\\BookResponse.cs",
+              "RelativeToolTip": "online_school\\Books\\Dto\\BookResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:02:47.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "BookUpdateRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Dto\\BookUpdateRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Dto\\BookUpdateRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Dto\\BookUpdateRequest.cs",
+              "RelativeToolTip": "online_school\\Books\\Dto\\BookUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:02:38.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "BookRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Dto\\BookRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Dto\\BookRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Dto\\BookRequest.cs",
+              "RelativeToolTip": "online_school\\Books\\Dto\\BookRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:02:29.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CourseResponse.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Dto\\CourseResponse.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Dto\\CourseResponse.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Dto\\CourseResponse.cs",
+              "RelativeToolTip": "online_school\\Courses\\Dto\\CourseResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:02:19.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "CourseUpdateRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Dto\\CourseUpdateRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Dto\\CourseUpdateRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Dto\\CourseUpdateRequest.cs",
+              "RelativeToolTip": "online_school\\Courses\\Dto\\CourseUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:02:12.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "CourseRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Dto\\CourseRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Dto\\CourseRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Dto\\CourseRequest.cs",
+              "RelativeToolTip": "online_school\\Courses\\Dto\\CourseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:01:58.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "StudentResponse.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Dto\\StudentResponse.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Dto\\StudentResponse.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Dto\\StudentResponse.cs",
+              "RelativeToolTip": "online_school\\Students\\Dto\\StudentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:01:43.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "StudentUpdateRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Dto\\StudentUpdateRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Dto\\StudentUpdateRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Dto\\StudentUpdateRequest.cs",
+              "RelativeToolTip": "online_school\\Students\\Dto\\StudentUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:01:27.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "StudentRequest.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Dto\\StudentRequest.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Dto\\StudentRequest.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Dto\\StudentRequest.cs",
+              "RelativeToolTip": "online_school\\Students\\Dto\\StudentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:01:16.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "online_school\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "online_school\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:37:40.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CreateSchema.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Data\\Migrations\\CreateSchema.cs",
+              "RelativeDocumentMoniker": "online_school\\Data\\Migrations\\CreateSchema.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Data\\Migrations\\CreateSchema.cs",
+              "RelativeToolTip": "online_school\\Data\\Migrations\\CreateSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:37:32.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "online_school\\Courses\\Models\\Course.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Courses\\Models\\Course.cs",
+              "RelativeToolTip": "online_school\\Courses\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:14:13.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Enrolment.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Models\\Enrolment.cs",
+              "RelativeDocumentMoniker": "online_school\\Enrolments\\Models\\Enrolment.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Enrolments\\Models\\Enrolment.cs",
+              "RelativeToolTip": "online_school\\Enrolments\\Models\\Enrolment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:11:01.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "StudetIdCard.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Models\\StudetIdCard.cs",
+              "RelativeDocumentMoniker": "online_school\\StudentIdCards\\Models\\StudetIdCard.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\StudentIdCards\\Models\\StudetIdCard.cs",
+              "RelativeToolTip": "online_school\\StudentIdCards\\Models\\StudetIdCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:02:12.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "online_school\\Books\\Models\\Book.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Books\\Models\\Book.cs",
+              "RelativeToolTip": "online_school\\Books\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T14:56:54.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "online_school.csproj",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\online_school.csproj",
+              "RelativeDocumentMoniker": "online_school\\online_school.csproj",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\online_school.csproj",
+              "RelativeToolTip": "online_school\\online_school.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T14:10:29.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "online_school\\Students\\Models\\Student.cs",
+              "ToolTip": "C:\\mycode\\asp.net\\online_school\\online_school\\Students\\Models\\Student.cs",
+              "RelativeToolTip": "online_school\\Students\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T14:09:17.472Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
